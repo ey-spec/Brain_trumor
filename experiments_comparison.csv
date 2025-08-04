@@ -1,0 +1,5 @@
+Model,Best Epoch,Train Acc @ Best,Val Acc @ Best,Overfitting Gap
+Adam,20,90.42%,87.57%,2.85%
+SGD,15,87.02%,88.70%,-1.68%
+RMSprop,20,89.65%,86.78%,2.87%
+SmallBatch_LowDrop,19,92.52%,89.14%,3.37%
